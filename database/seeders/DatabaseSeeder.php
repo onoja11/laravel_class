@@ -4,6 +4,7 @@ namespace Database\Seeders;
 
 // use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 
+use App\Models\Car;
 use App\Models\UserType;
 use Illuminate\Database\Seeder;
 
@@ -21,8 +22,18 @@ class DatabaseSeeder extends Seeder
         //     'email' => 'test@example.com',
         // ]);
 
-        // UserType::create([
-        //     'name'=> 'Admin'
-        // ]);
+        Car::create([
+            'user_id'=> 1,
+            'model'=> 'Toyota Camry',
+            'plate_no'=> '122',
+            'description'=> "very sahrp car",
+            'price'=> 20000,
+            'rate'=> 2,
+            'status' => 1
+            
+        ]);
+
+
+
     }
 }

@@ -15,7 +15,7 @@
                     @endif
                         <h1>{{ $user_type->name }}</h1>
                     {{ __('You are logged in!') }}
-                    
+                
                 </div>
             </div>
         </div>

@@ -23,9 +23,10 @@ class HomeController extends Controller
      *
      * @return \Illuminate\Contracts\Support\Renderable
      */
-    public function index()
+   public function index()
     {
-        $user_type = Auth::user()->userType;
+         $user_id = Auth::id();
+        $user_type = User::where('id',$user_id)->first()->userType;
         return view('home', compact('user_type'));
-    }
+    } 
 }

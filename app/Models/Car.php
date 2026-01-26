@@ -8,4 +8,12 @@ use Illuminate\Database\Eloquent\Model;
 class Car extends Model
 {
     use HasFactory;
+    protected $fillable = [
+        'model',
+        'plate_no',
+        'description',
+        'price',
+        'rate',
+        'user_id',
+    ];
 }
